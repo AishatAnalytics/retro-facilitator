@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-04-29T17:11:03.363941",
+  "feedback": [
+    {
+      "category": "went_well",
+      "feedback": "Daily standups were focused and under 15 minutes"
+    },
+    {
+      "category": "went_well",
+      "feedback": "We shipped the API redesign on time"
+    },
+    {
+      "category": "went_well",
+      "feedback": "Code review quality improved this sprint"
+    },
+    {
+      "category": "went_well",
+      "feedback": "Team communication was excellent"
+    },
+    {
+      "category": "improve",
+      "feedback": "Too many context switches between tasks"
+    },
+    {
+      "category": "improve",
+      "feedback": "Staging environment was down for 2 days"
+    },
+    {
+      "category": "improve",
+      "feedback": "Requirements changed mid sprint twice"
+    },
+    {
+      "category": "improve",
+      "feedback": "Documentation is still lagging behind"
+    },
+    {
+      "category": "improve",
+      "feedback": "Too many unplanned tickets added to sprint"
+    },
+    {
+      "category": "action",
+      "feedback": "Set up automated staging environment checks"
+    },
+    {
+      "category": "action",
+      "feedback": "Create a change freeze policy mid sprint"
+    },
+    {
+      "category": "action",
+      "feedback": "Assign documentation owner each sprint"
+    }
+  ],
+  "analysis": "# Sprint Retrospective Analysis\n\n## 1. SPRINT HEALTH SCORE: **6.5/10**\n\nThe team demonstrates strong collaboration and delivery capabilities, but is being undermined by external disruptions and process gaps around scope management.\n\n---\n\n## 2. TOP 3 THEMES \u2014 What Went Well \u2705\n\n| Theme | Evidence |\n|-------|----------|\n| **Effective Communication** | Focused standups (<15 min), excellent team communication |\n| **Delivery Excellence** | API redesign shipped on time despite challenges |\n| **Quality Focus** | Code review quality improved |\n\n---\n\n## 3. TOP 3 THEMES \u2014 Needs Improvement \u26a0\ufe0f\n\n| Theme | Evidence |\n|-------|----------|\n| **Sprint Scope Instability** | Mid-sprint requirement changes (2x), unplanned tickets added |\n| **Environment Reliability** | Staging down for 2 days (blocking work) |\n| **Technical Debt (Documentation)** | Documentation consistently lagging |\n\n---\n\n## 4. PRIORITIZED ACTION ITEMS \ud83d\udccb\n\n| Priority | Action | Owner Suggestion | Timeline |\n|----------|--------|------------------|----------|\n| **1** | Implement sprint scope change policy \u2014 changes require PO + team approval after Day 3 | Product Owner + Scrum Master | This week |\n| **2** | Set up automated staging health checks with alerts | DevOps/Platform Lead | Sprint 1 |\n| **3** | Create \"unplanned work\" buffer (10-15% capacity) in sprint planning | Scrum Master | Next planning |\n| **4** | Assign rotating Documentation Owner role per sprint | Tech Lead | Next sprint |\n| **5** | Establish WIP limits to reduce context switching (max 2 active items/dev) | Team agreement | Immediate |\n\n---\n\n## 5. ONE KEY INSIGHT \ud83d\udca1\n\n> **\"The team is high-performing when protected, but the system around them is leaky.\"**\n\nYour execution is strong (on-time delivery, quality reviews, tight standups). The friction is coming from *upstream instability* (changing requirements, unplanned work) and *infrastructure gaps* (staging). The team isn't the problem \u2014 the boundaries are.\n\n**Discussion prompt:** *\"What would it take to say 'no' or 'not this sprint' to mid-sprint changes?\"*\n\n---\n\n## 6. RECOMMENDED FOCUS FOR NEXT SPRINT \ud83c\udfaf\n\n### **\"Protect the Sprint\"**\n\n- Commit to **zero scope additions after Day 2** (unless critical P0)\n- Track and make visible all unplanned work that enters the sprint\n- Measure: % of committed stories completed vs. added mid-sprint\n\nThis will help the team understand the true cost of disruption and give leadership data to support better planning upstream.\n\n---\n\n*Good retrospective energy here \u2014 the team is self-aware. Now convert that awareness into boundaries.* \ud83d\ude80"
+}
